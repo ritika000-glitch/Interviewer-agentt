@@ -1,0 +1,371 @@
+/* components/ResumeUpload.css */
+
+.upload-wrapper {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  padding: 50px 6%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Large responsive card */
+.upload-card {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 5rem;
+
+  backdrop-filter: blur(24px);
+  border-radius: 32px;
+
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.upload-card.dark {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.upload-card.light {
+  background: rgba(255, 255, 255, 0.85);
+  border: 2px solid rgba(255, 182, 193, 0.3);
+  box-shadow: 0 25px 60px rgba(255, 107, 138, 0.15);
+}
+
+/* Header */
+.upload-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.upload-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.upload-title.dark {
+  color: #ffffff;
+}
+
+.upload-title.light {
+  color: #4a2c36;
+}
+
+.upload-subtitle {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.upload-subtitle.dark {
+  color: #8892b0;
+}
+
+.upload-subtitle.light {
+  color: #6b4c5a;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 1.8rem;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-label.dark {
+  color: #ccd6f6;
+}
+
+.form-label.light {
+  color: #d6336c;
+}
+
+/* Name input */
+.name-input {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  border-radius: 16px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.name-input.dark {
+  background: rgba(255, 255, 255, 0.06);
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.name-input.dark:focus {
+  outline: none;
+  border-color: #667eea;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+}
+
+.name-input.dark::placeholder {
+  color: #495670;
+}
+
+.name-input.light {
+  background: rgba(255, 255, 255, 0.8);
+  border: 2px solid rgba(255, 182, 193, 0.3);
+  color: #4a2c36;
+}
+
+.name-input.light:focus {
+  outline: none;
+  border-color: #ff6b8a;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(255, 107, 138, 0.1);
+}
+
+.name-input.light::placeholder {
+  color: #b895a0;
+}
+
+/* Resume drop zone */
+.drop-zone {
+  width: 100%;
+  border-radius: 20px;
+  padding: 3.5rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.drop-zone.dark {
+  border: 2px dashed rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.drop-zone.dark:hover {
+  border-color: #667eea;
+  background: rgba(102, 126, 234, 0.05);
+}
+
+.drop-zone.light {
+  border: 2px dashed rgba(255, 107, 138, 0.3);
+  background: rgba(255, 107, 138, 0.03);
+}
+
+.drop-zone.light:hover {
+  border-color: #ff6b8a;
+  background: rgba(255, 107, 138, 0.06);
+}
+
+.drop-zone.dragging {
+  transform: scale(1.01);
+}
+
+.drop-zone.dark.dragging {
+  border-color: #667eea;
+  background: rgba(102, 126, 234, 0.08);
+}
+
+.drop-zone.light.dragging {
+  border-color: #ff6b8a;
+  background: rgba(255, 107, 138, 0.1);
+}
+
+.hidden-input {
+  display: none;
+}
+
+/* Drop content */
+.drop-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.upload-icon-wrapper {
+  padding: 1rem;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.upload-icon-wrapper.dark {
+  background: rgba(102, 126, 234, 0.1);
+}
+
+.upload-icon-wrapper.light {
+  background: rgba(255, 107, 138, 0.1);
+}
+
+.upload-icon {
+  font-size: 3rem;
+}
+
+.drop-main-text {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.drop-main-text.dark {
+  color: #ccd6f6;
+}
+
+.drop-main-text.light {
+  color: #4a2c36;
+}
+
+.drop-sub-text {
+  font-size: 0.85rem;
+}
+
+.drop-sub-text.dark {
+  color: #495670;
+}
+
+.drop-sub-text.light {
+  color: #b895a0;
+}
+
+/* Start button */
+.start-btn {
+  width: 100%;
+  min-height: 56px;
+  padding: 1rem;
+  margin-top: 0.5rem;
+
+  font-size: 1.1rem;
+  font-weight: 700;
+
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: all 0.3s ease;
+}
+
+.start-btn.dark {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  box-shadow: 0 8px 30px rgba(102, 126, 234, 0.25);
+}
+
+.start-btn.dark:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(102, 126, 234, 0.35);
+}
+
+.start-btn.light {
+  background: linear-gradient(135deg, #ff6b8a, #ff8a9e);
+  color: white;
+  box-shadow: 0 8px 30px rgba(255, 107, 138, 0.3);
+}
+
+.start-btn.light:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(255, 107, 138, 0.4);
+}
+
+.start-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Loader */
+.btn-loader {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.btn-loader.dark,
+.btn-loader.light {
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  border-top-color: #ffffff;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Large screens */
+@media (min-width: 1400px) {
+  .upload-card {
+    max-width: 1200px;
+    padding: 4.5rem 6rem;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .upload-wrapper {
+    min-height: calc(100vh - 70px);
+    padding: 30px 20px;
+  }
+
+  .upload-card {
+    max-width: 100%;
+    padding: 2.5rem 2rem;
+    border-radius: 24px;
+  }
+
+  .upload-title {
+    font-size: 2rem;
+  }
+
+  .upload-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .drop-zone {
+    padding: 2rem 1rem;
+  }
+
+  .upload-icon {
+    font-size: 2.5rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .upload-wrapper {
+    padding: 20px 15px;
+  }
+
+  .upload-card {
+    padding: 1.5rem 1rem;
+    border-radius: 20px;
+  }
+
+  .upload-title {
+    font-size: 1.6rem;
+  }
+
+  .name-input {
+    padding: 0.8rem 1rem;
+  }
+
+  .drop-zone {
+    padding: 1.5rem 0.8rem;
+  }
+
+  .start-btn {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+}
